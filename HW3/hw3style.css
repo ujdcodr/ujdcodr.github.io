@@ -1,3 +1,20 @@
+@font-face {
+	font-family: 'GeorgiaPro';
+	src : url(georgia-pro-w01.ttf);
+	font-style: normal;
+	font-weight: 100;
+
+}
+@font-face {
+        font-family: 'GeorgiaIT';
+        src : url(georgia-italic.ttf);
+        font-style: normal;
+        font-weight: 100;
+
+}
+
+
+
 #top {
 	border: 2px solid black;
 	height: 200px;
@@ -5,9 +22,12 @@
 	margin-left:500px;
 	margin-top:50px;
 	text-align:center;
-	font-size: 50px;
+	font-size: 65px;
 }
 
+body {
+    font-family: 'GeorgiaPro';
+}
 
 
 #bot {
@@ -62,13 +82,13 @@
 
 #t1 {
         margin-left:290px;
-        margin-top:-30px;
+        margin-top:-60px;
         text-align:center;
 }
 td{
 	padding:11px;
 	font-size:14px;
-	font-style:italic;
+	font-family:'GeorgiaIT';
 
 }
 #t2 {
@@ -92,5 +112,7 @@ a:visited {
 
 #copyright{
         font-size:10px;
+	font-family:'GeorgiaIT'
 
 }
+
