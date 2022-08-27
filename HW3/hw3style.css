@@ -1,11 +1,14 @@
 #top {
 	border: 2px solid black;
 	height: 200px;
-	width: 1000px;
-	margin-left:400px;
+	width: 800px;
+	margin-left:500px;
 	margin-top:50px;
 	text-align:center;
+	font-size: 50px;
 }
+
+
 
 #bot {
         height: 100px;
@@ -16,6 +19,78 @@
 
 
 
-table {
-	margin: auto;
+.imag1 {
+	width:1000px;
+	height:1000px;
+	margin-left:400px;
+	margin-top:40px;
+}
+
+.i1{
+	width:1000px;
+	height:1000px;
+	object-fit: cover;
+}
+
+.imag2 {
+        width:1000px;
+        height:1000px;
+	margin-left:400px;
+	margin-top:10px;
+	margin-bottom:10px;
+}
+
+.i2{
+        width:1000px;
+        height:1000px;
+        object-fit: cover;
+}
+
+.imag3 {
+        width:1000px;
+        height:1000px;
+	margin-left:400px;
+	margin-bottom:40px;
+}
+
+.i3{
+        width:1000px;
+        height:1000px;
+        object-fit: cover;
+}
+
+
+#t1 {
+        margin-left:290px;
+        margin-top:-30px;
+        text-align:center;
+}
+td{
+	padding:11px;
+	font-size:14px;
+	font-style:italic;
+
+}
+#t2 {
+        margin: auto;
+}
+
+a{
+
+	text-decoration: none;
+	color:gray;
+}
+a:hover{
+	text-decoration: none;
+        color:black;
+
+}
+a:visited {
+	text-decoration: none;
+
+}
+
+#copyright{
+        font-size:10px;
+
 }
