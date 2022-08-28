@@ -13,28 +13,45 @@
 
 }
 
+@font-face {
+        font-family: 'GeorgiaBold';
+        src : url(georgia-bold.ttf);
+        font-style: normal;
+        font-weight: 100;
 
+}
+
+body {
+	background:white;
+}
+#foreground{
+	background:white;
+	width:1200px;
+	margin-left:300px;
+
+}
 
 #top {
 	border: 2px solid black;
-	height: 200px;
+	height: 150px;
 	width: 800px;
-	margin-left:500px;
 	margin-top:50px;
+	margin-left:200px;
 	text-align:center;
 	font-size: 65px;
 }
 
-body {
+#pj {
     font-family: 'GeorgiaPro';
+    margin-top:25px;
 }
 
 
 #bot {
         height: 100px;
-        width: 1000px;
-        margin-left:400px;
+        width: 800px;
         text-align:center;
+	margin-left:200px;
 }
 
 
@@ -42,8 +59,8 @@ body {
 .imag1 {
 	width:1000px;
 	height:1000px;
-	margin-left:400px;
-	margin-top:40px;
+	margin-top:60px;
+	margin-left:100px;
 }
 
 .i1{
@@ -55,8 +72,8 @@ body {
 .imag2 {
         width:1000px;
         height:1000px;
-	margin-left:400px;
 	margin-top:10px;
+	margin-left:100px;
 	margin-bottom:10px;
 }
 
@@ -69,8 +86,8 @@ body {
 .imag3 {
         width:1000px;
         height:1000px;
-	margin-left:400px;
 	margin-bottom:40px;
+	margin-left:100px;
 }
 
 .i3{
@@ -81,18 +98,19 @@ body {
 
 
 #t1 {
-        margin-left:290px;
-        margin-top:-60px;
+        margin-left:270px;
+        margin-top:-70px;
         text-align:center;
 }
 td{
-	padding:11px;
+	padding:14px;
 	font-size:14px;
 	font-family:'GeorgiaIT';
 
 }
 #t2 {
-        margin: auto;
+	margin-left:320px;
+        margin-top:-5px;
 }
 
 a{
@@ -111,8 +129,12 @@ a:visited {
 }
 
 #copyright{
-        font-size:10px;
+        font-size:12.5px;
 	font-family:'GeorgiaIT'
 
 }
 
+#home, #nature, #urban, #bio {
+	font-size:30px;
+	font-family:'GeorgiaBold';
+}
