@@ -57,42 +57,42 @@ body {
 
 
 .imag1 {
-	width:1000px;
-	height:1000px;
-	margin-top:60px;
-	margin-left:100px;
+	width:900px;
+	height:900px;
+	margin-top:100px;
+	margin-left:150px;
 }
 
 .i1{
-	width:1000px;
-	height:1000px;
+	width:900px;
+	height:900px;
 	object-fit: cover;
 }
 
 .imag2 {
-        width:1000px;
-        height:1000px;
+        width:900px;
+        height:900px;
 	margin-top:10px;
-	margin-left:100px;
+	margin-left:150px;
 	margin-bottom:10px;
 }
 
 .i2{
-        width:1000px;
-        height:1000px;
+        width:900px;
+        height:900px;
         object-fit: cover;
 }
 
 .imag3 {
-        width:1000px;
-        height:1000px;
-	margin-bottom:40px;
-	margin-left:100px;
+        width:900px;
+        height:900px;
+	margin-bottom:45px;
+	margin-left:150px;
 }
 
 .i3{
-        width:1000px;
-        height:1000px;
+        width:900px;
+        height:900px;
         object-fit: cover;
 }
 
@@ -110,17 +110,18 @@ td{
 }
 #t2 {
 	margin-left:320px;
-        margin-top:-5px;
+        margin-top:-1px;
 }
 
 a{
 
 	text-decoration: none;
-	color:gray;
+	color: #4C4E52;
 }
 a:hover{
 	text-decoration: none;
         color:black;
+	transition-duration:0.4s;
 
 }
 a:visited {
@@ -138,3 +139,8 @@ a:visited {
 	font-size:30px;
 	font-family:'GeorgiaBold';
 }
+#nature, #urban, #bio{
+	margin-top:10in;
+}
+#bio{
+	margin-bottom:10in;
