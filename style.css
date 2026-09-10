@@ -240,6 +240,8 @@ span.c { color: var(--ink); font-size: 0.94em; }
   color: var(--ink);
 }
 
+.swipe-hint { display: none; }
+
 /* ---------- publication topic filters ---------- */
 .pub-filters {
   display: flex;
@@ -341,7 +343,24 @@ span.c { color: var(--ink); font-size: 0.94em; }
   .pub-legend { display: block; margin-top: 0.3rem; }
 
   /* publications: no hover on touch — swipe an entry right to reveal its TLDR + link */
-  .pubs li { padding: 0; overflow: hidden; }
+  .swipe-hint {
+    display: block;
+    font-size: 0.85rem;
+    font-style: italic;
+    color: var(--ink);
+    margin: 0 0 1rem;
+  }
+  .pubs li {
+    display: grid;
+    padding: 0;
+    overflow: hidden;
+  }
+  .pub-front,
+  .pub-overlay {
+    grid-row: 1;
+    grid-column: 1;
+    min-width: 0;
+  }
   .pub-front {
     position: relative;
     z-index: 2;
@@ -360,8 +379,6 @@ span.c { color: var(--ink); font-size: 0.94em; }
     font-size: 1.3rem;
   }
   .pub-overlay {
-    position: absolute;
-    inset: 0;
     z-index: 1;
     opacity: 1;
     pointer-events: auto;
