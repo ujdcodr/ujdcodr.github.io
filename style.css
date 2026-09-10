@@ -340,16 +340,36 @@ span.c { color: var(--ink); font-size: 0.94em; }
   .page-header h1 { font-size: 1.35rem; }
   .pub-legend { display: block; margin-top: 0.3rem; }
 
-  /* publications: no hover overlay on touch — show everything inline, whole entry is tappable */
-  .pubs li { cursor: pointer; }
+  /* publications: no hover on touch — swipe an entry right to reveal its TLDR + link */
+  .pubs li { padding: 0; overflow: hidden; }
+  .pub-front {
+    position: relative;
+    z-index: 2;
+    background: var(--ground);
+    padding: 0.75rem 2rem 0.75rem 0;
+    transform: translateX(0);
+    touch-action: pan-y;
+  }
+  .pub-front::after {
+    content: "›";
+    position: absolute;
+    right: 0.25rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--rule);
+    font-size: 1.3rem;
+  }
   .pub-overlay {
-    position: static;
+    position: absolute;
+    inset: 0;
+    z-index: 1;
     opacity: 1;
     pointer-events: auto;
     transition: none;
     box-shadow: none;
     border: none;
-    background: transparent;
-    padding: 0.5rem 0 0;
+    background: var(--ground);
+    padding: 0.75rem 0;
+    justify-content: center;
   }
 }
